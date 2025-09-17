@@ -1,0 +1,5 @@
+.vertex { fill: white; stroke: black; stroke-width: 2; }
+.edge { stroke: #555; stroke-width: 2; fill: none; }
+.vertex-label, .edge-label { font-family: Arial, Helvetica, sans-serif; font-size: 12px; fill: #222; }
+#vertex-B { fill: red; }
+#edge-a { stroke: blue; }
